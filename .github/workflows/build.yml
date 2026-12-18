@@ -17,6 +17,9 @@ jobs:
           java-version: '17'
       - run: npm install
       - run: npx cap add android
+      - name: Enable PiP in AndroidManifest
+        run: |
+          sed -i 's/<activity/<activity android:supportsPictureInPicture="true" android:resizeableActivity="true"/' android/app/src/main/AndroidManifest.xml
       - run: npx cap sync
       - name: Build APK
         run: |
