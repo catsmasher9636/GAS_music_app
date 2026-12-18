@@ -4,7 +4,7 @@
   "appName": "Music Recorder",
   "webDir": "www",
   "server": {
-    "url": "https://script.google.com/macros/s/AKfycbwJaLKzQ-dLaxQf-tYveZzE-_ANLHxLDItetIK_cXUYAe0reYOAtpMyHQ76dmD-tUpJGA/exec",
+    "url": "https://script.google.com/macros/s/AKfycbwSm3ceNjg-ZOpx1lqD1UMSMsGSqpYQPZ9BPKsurghtjFtPKEMZC1JSxyt9c_0BHbmwOg/exec",
     "cleartext": true,
     "allowNavigation": [
       "*.google.com",
