@@ -1,0 +1,9 @@
+{
+  "appId": "com.example.gasmusicapp",
+  "appName": "Music Recorder",
+  "webDir": "www",
+  "server": {
+    "url": "https://script.google.com/a/macros/kita9.ed.jp/s/AKfycbygaSzDeKJ1iNLNEBXMYHC-nfD1fpC7J4HoIekHT-4/dev",
+    "cleartext": true
+  }
+}
